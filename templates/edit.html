@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Edit</title>
+
+<style>
+body {
+    font-family: 'Segoe UI';
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+form {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: white;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #3b82f6;
+    border: none;
+    color: white;
+    border-radius: 6px;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Edit Book</h2>
+
+<form action="/update/{{ book[0] }}" method="POST">
+<input type="text" name="title" value="{{ book[1] }}">
+<input type="text" name="author" value="{{ book[2] }}">
+
+<select name="status">
+<option>Not Started</option>
+<option>Reading</option>
+<option>Completed</option>
+</select>
+
+<button>Update</button>
+</form>
+
+</body>
+</html>
